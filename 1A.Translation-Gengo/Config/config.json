@@ -1,0 +1,98 @@
+{
+  "system": {
+    "name": "1A.Translation-Gengo",
+    "version": "1.0.0",
+    "log_level": "INFO",
+    "max_concurrent_tasks": 3,
+    "timeout_seconds": 1800
+  },
+  "apis": {
+    "deepl": {
+      "api_key": "YOUR_DEEPL_API_KEY_HERE",
+      "base_url": "https://api-free.deepl.com/v2",
+      "max_requests_per_minute": 50,
+      "retry_attempts": 3
+    },
+    "openai": {
+      "api_key": "YOUR_OPENAI_API_KEY_HERE",
+      "model": "gpt-4",
+      "max_tokens": 4000,
+      "temperature": 0.3
+    },
+    "anthropic": {
+      "api_key": "YOUR_ANTHROPIC_API_KEY_HERE",
+      "model": "claude-3-sonnet-20240229",
+      "max_tokens": 4000
+    }
+  },
+  "gengo": {
+    "base_url": "https://gengo.com",
+    "login_url": "https://gengo.com/auth/login",
+    "workbench_url": "https://gengo.com/translator/workbench",
+    "username": "YOUR_GENGO_USERNAME",
+    "password": "YOUR_GENGO_PASSWORD",
+    "human_behavior": {
+      "typing_speed_min": 50,
+      "typing_speed_max": 120,
+      "pause_between_actions_min": 0.5,
+      "pause_between_actions_max": 2.0,
+      "mouse_movement_variance": 0.1,
+      "scroll_behavior": true
+    }
+  },
+  "translation": {
+    "source_language": "en",
+    "target_language": "zh-CN",
+    "quality_threshold": 0.98,
+    "max_processing_time_minutes": 30,
+    "idiom_translation": true,
+    "context_aware": true,
+    "preserve_formatting": true
+  },
+  "quality_control": {
+    "enable_auto_review": true,
+    "enable_grammar_check": true,
+    "enable_consistency_check": true,
+    "enable_terminology_check": true,
+    "min_confidence_score": 0.95
+  },
+  "file_processing": {
+    "supported_formats": {
+      "text": [".txt", ".md", ".rtf"],
+      "documents": [".docx", ".doc", ".pdf"],
+      "presentations": [".pptx", ".ppt"],
+      "spreadsheets": [".xlsx", ".xls", ".csv"],
+      "images": [".png", ".jpg", ".jpeg", ".gif", ".bmp"],
+      "audio": [".mp3", ".wav", ".m4a", ".flac"],
+      "video": [".mp4", ".avi", ".mov", ".mkv"]
+    },
+    "max_file_size_mb": 100,
+    "temp_directory": "./temp"
+  },
+  "database": {
+    "type": "sqlite",
+    "path": "./Database/translation.db",
+    "backup_interval_hours": 24,
+    "max_backups": 30
+  },
+  "glossary": {
+    "auto_update": true,
+    "update_interval_hours": 168,
+    "cloud_sync": true,
+    "local_path": "./Glossary/",
+    "cloud_path": "gs://translation-glossary-bucket/"
+  },
+  "logging": {
+    "level": "INFO",
+    "file_path": "./Logs/translation.log",
+    "max_file_size_mb": 50,
+    "backup_count": 10,
+    "console_output": true
+  },
+  "security": {
+    "encrypt_sensitive_data": true,
+    "api_key_rotation_days": 90,
+    "session_timeout_minutes": 60,
+    "rate_limiting": true
+  }
+}

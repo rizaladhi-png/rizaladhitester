@@ -1,0 +1,17 @@
+Welcome to the 1A.Translation-Gengo automation system!
+
+This is a sample text file that demonstrates the translation capabilities of our system. The system is designed to provide high-quality translations from English to Simplified Chinese while maintaining human-like behavior patterns.
+
+Key Features:
+- Advanced AI-powered translation using DeepL, OpenAI, and Anthropic APIs
+- Human-like typing and interaction patterns
+- Comprehensive quality control and assessment
+- Support for multiple file formats including text, documents, images, audio, and video
+- Automated workflow management
+- Real-time quality monitoring with >98% accuracy target
+
+The system follows Gengo's translation guidelines and maintains professional standards throughout the translation process. It includes automated review, grammar checking, consistency validation, and terminology management.
+
+Technical specifications include support for various languages, context-aware translation, idiom handling, and formatting preservation. The system is designed to process files in under 30 minutes while maintaining the highest quality standards.
+
+For more information, please refer to the documentation and configuration files included with the system.
